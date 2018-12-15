@@ -1,1 +1,1 @@
-Talk less, think more.
+[Installation](https://github.com/GHY-ORG/larva/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/GHY-ORG/larva/wiki/Cheat-Sheet) - [FAQ](https://github.com/GHY-ORG/larva/wiki/FAQ) - [API Reference](https://github.com/GHY-ORG/larva/wiki/)
