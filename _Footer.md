@@ -1,0 +1,1 @@
+Talk less, think more.
